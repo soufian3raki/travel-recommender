@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TravelRecommender - Descubre tu próximo destino</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Barra de navegación -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-plane"></i>
+                <span>TravelRecommender</span>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="#inicio" class="nav-link active">Inicio</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#sobre-nosotros" class="nav-link">Sobre Nosotros</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contacto" class="nav-link">Contacto</a>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Página de inicio -->
+    <section id="inicio" class="page active">
+        <div class="hero">
+            <div class="hero-content">
+                <h1>Descubre tu próximo destino</h1>
+                <p>Encuentra las mejores recomendaciones de viaje personalizadas según tus preferencias</p>
+                <button class="cta-button" onclick="scrollToRecommendations()">Explorar Destinos</button>
+            </div>
+        </div>
+
+        <!-- Sección de recomendaciones -->
+        <div class="recommendations-section">
+            <h2>Nuestras Recomendaciones</h2>
+            <div class="recommendations-grid">
+                <!-- Recomendación de playa -->
+                <div class="recommendation-card" data-type="playa">
+                    <div class="card-header">
+                        <h3>Destinos de Playa</h3>
+                        <i class="fas fa-umbrella-beach"></i>
+                    </div>
+                    <div class="card-images">
+                        <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=400&h=300&fit=crop" alt="Playa tropical" class="card-image">
+                        <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=400&h=300&fit=crop" alt="Atardecer en la playa" class="card-image">
+                    </div>
+                    <div class="card-content">
+                        <p>Descubre las playas más hermosas del mundo. Desde aguas cristalinas hasta arenas doradas, encuentra tu paraíso perfecto.</p>
+                        <button class="card-button" onclick="showRecommendation('playa')">Ver Detalles</button>
+                    </div>
+                </div>
+
+                <!-- Recomendación de templo -->
+                <div class="recommendation-card" data-type="templo">
+                    <div class="card-header">
+                        <h3>Templos y Cultura</h3>
+                        <i class="fas fa-temple-buddhist"></i>
+                    </div>
+                    <div class="card-images">
+                        <img src="https://images.unsplash.com/photo-1548013146-72479768bada?w=400&h=300&fit=crop" alt="Templo de Angkor Wat" class="card-image">
+                        <img src="https://images.unsplash.com/photo-1524492412937-b28074a5d7da?w=400&h=300&fit=crop" alt="Templo de Bagan" class="card-image">
+                    </div>
+                    <div class="card-content">
+                        <p>Sumérgete en la rica cultura y espiritualidad de templos ancestrales alrededor del mundo.</p>
+                        <button class="card-button" onclick="showRecommendation('templo')">Ver Detalles</button>
+                    </div>
+                </div>
+
+                <!-- Recomendación por país -->
+                <div class="recommendation-card" data-type="pais">
+                    <div class="card-header">
+                        <h3>Por País</h3>
+                        <i class="fas fa-globe-americas"></i>
+                    </div>
+                    <div class="card-images">
+                        <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=400&h=300&fit=crop" alt="Japón - Monte Fuji" class="card-image">
+                        <img src="https://images.unsplash.com/photo-1502602898536-47ad22581b52?w=400&h=300&fit=crop" alt="Italia - Roma" class="card-image">
+                    </div>
+                    <div class="card-content">
+                        <p>Explora destinos únicos organizados por país. Cada nación tiene su propia magia y encanto especial.</p>
+                        <button class="card-button" onclick="showRecommendation('pais')">Ver Detalles</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Página sobre nosotros -->
+    <section id="sobre-nosotros" class="page">
+        <div class="page-container">
+            <h1>Sobre Nosotros</h1>
+            
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>Nuestra Misión</h2>
+                    <p>En TravelRecommender, creemos que cada viaje debe ser una experiencia única y memorable. Nuestro objetivo es ayudarte a descubrir destinos increíbles que se adapten perfectamente a tus gustos y preferencias.</p>
+                    
+                    <h2>¿Qué nos hace diferentes?</h2>
+                    <ul class="features-list">
+                        <li><i class="fas fa-check-circle"></i> Recomendaciones personalizadas basadas en tus intereses</li>
+                        <li><i class="fas fa-check-circle"></i> Información detallada y actualizada sobre cada destino</li>
+                        <li><i class="fas fa-check-circle"></i> Contenido multimedia rico para una mejor experiencia</li>
+                        <li><i class="fas fa-check-circle"></i> Navegación intuitiva y fácil de usar</li>
+                    </ul>
+                </div>
+                
+                <div class="about-stats">
+                    <div class="stat-item">
+                        <h3>500+</h3>
+                        <p>Destinos únicos</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>50K+</h3>
+                        <p>Usuarios satisfechos</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>100+</h3>
+                        <p>Países cubiertos</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Página de contacto -->
+    <section id="contacto" class="page">
+        <div class="page-container">
+            <h1>Contacto</h1>
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h2>¡Ponte en contacto con nosotros!</h2>
+                    <p>¿Tienes alguna pregunta o sugerencia? Nos encantaría escucharte.</p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>info@travelrecommender.com</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <span>+1 (555) 123-4567</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Madrid, España</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <form class="contact-form" id="contactForm">
+                    <h3>Envíanos un mensaje</h3>
+                    <div class="form-group">
+                        <label for="name">Nombre completo</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Correo electrónico</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Asunto</label>
+                        <input type="text" id="subject" name="subject" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Mensaje</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="submit-button">Enviar Mensaje</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal para recomendaciones detalladas -->
+    <div id="recommendationModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <div id="modalContent"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
